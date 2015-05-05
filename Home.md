@@ -4,7 +4,7 @@ Her microcontroller is an AT Tiny 44u but any Arduino compatible microcontroller
 
 I was able to source the materials and parts for 40 of these at a cost of approximately $29 each, not including amortized cost of the 3D printer and laser cutter.
 
-30 Children between the ages of approx 8 and 15 were able to assemble these, with help from some adults who had rehearsed in about an hour and 15 minutes.
+30 Children between the ages of approx 8 and 15 were able to assemble these, with help from some adults who had rehearsed, in about an hour and 15 minutes.
 
 I'll work on improving her gait but her behavior was good enough to get the point across and everyone seemed to enjoy their new pets which are approved by even the most stringent of residential building boards.
 
