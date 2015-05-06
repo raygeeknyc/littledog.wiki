@@ -1,10 +1,11 @@
 You need the following parts for the electronics
    * A mini breadboard, Size: 35 * 47 * 8.5mm
    * A 4xAAA battery pack measuring 4.88" x 2.75" with a switch, mine was from Radio Shack
-   * 7 3" M-M jumpers
-   * 4 3" M-F jumpers
-   * A 220Ohm (or close) current limiting resistor
    * An LED
+   * A 200Ohm (or close) current limiting resistor for the LED
    * An HC-SR04 ultrasonic distance sensor
    * An AT Tiny 44U microcontroller, DIP 14 package
-   * ...
+   * A 5V voltage regulator such as the L4931-5.0 TO-92
+   * 2 capacitors to work with your voltage regulator. I used 2 10uF electrolytic capacitors
+   * 7 3" M-M jumpers
+   * 4 3" M-F jumpers for the ping sensor
