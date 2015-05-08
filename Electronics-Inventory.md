@@ -9,3 +9,6 @@ You need the following parts for the electronics
    * 2 capacitors to work with your voltage regulator. I used 2 10uF electrolytic capacitors
    * 7 3" M-M jumpers
    * 4 3" M-F jumpers for the ping sensor
+   * 2 Solar 8.5g Micro Servos
+      * These are precisely matched to the size and placement of the cutouts in the 2 body plates
+      * If you use other, 9g. microservos you would have to slightly tweak the size of the cutouts and the surrounding mounting holes in the body plates
